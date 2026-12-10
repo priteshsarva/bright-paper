@@ -8,6 +8,7 @@ import ProductDetail from './pages/ProductDetail';
 import Gallery from './pages/Gallery';
 import Services from './pages/Services';
 import Contact from './pages/Contact';
+import SuratSupplier from './pages/SuratSupplier';
 import CTASection from './components/home/CTASection';
 import ScrollToTop from './components/ScrollToTop';
 import Loader from './components/Loader';
@@ -42,6 +43,7 @@ function AppContent() {
           <Route path="/gallery" element={<Gallery />} />
           <Route path="/services" element={<Services />} />
           <Route path="/contact" element={<Contact />} />
+          <Route path="/paper-supplier-surat" element={<SuratSupplier />} />
           <Route path="/card" element={<DigitalVisitingCard />} />
           <Route path="/qr" element={<Qqr />} />
           <Route path="/card/arun-asawa" element={<AsDigitalVisitingCard />} />

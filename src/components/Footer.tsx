@@ -153,6 +153,14 @@ export default function Footer() {
                   </Link>
                 </li>
               ))}
+              <li>
+                <Link
+                  to="/paper-supplier-surat"
+                  className="text-black hover:text-primary transition-colors"
+                >
+                  Paper Supplier in Surat
+                </Link>
+              </li>
             </ul>
           </div>
 
@@ -177,10 +185,22 @@ export default function Footer() {
               </li>
               <li className="flex items-start space-x-3">
                 <MapPin className="text-primary mt-1" size={18} />
+                {/* Full address, worded as on the Google Business Profile, so search
+                    engines see the same name, address and phone everywhere. */}
                 <a href={COMPANY_INFO.address.mapLink} target="_blank" rel="noopener noreferrer" className="text-black hover:text-primary transition-colors">
-                  {COMPANY_INFO.address.city}, {COMPANY_INFO.address.state}
+                  {COMPANY_INFO.address.street}, {COMPANY_INFO.address.city}, {COMPANY_INFO.address.state} - {COMPANY_INFO.address.pincode}
                 </a>
 
+              </li>
+              <li className="pl-[30px]">
+                <a
+                  href={COMPANY_INFO.address.mapLink}
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  className="inline-block font-semibold text-primary hover:underline"
+                >
+                  Find us on Google Maps &rarr;
+                </a>
               </li>
             </ul>
           </div>

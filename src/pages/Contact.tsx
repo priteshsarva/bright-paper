@@ -10,6 +10,7 @@ import { InquirySubmission } from '../types/database.types';
 import { submitInquiry } from '../utils/inquiryForm';
 import backgroundImage from '../assets/images/bgOfAllheaders.jpeg';
 import Seo from '../components/Seo';
+import LocationMap from '../components/LocationMap';
 import { PAGE_SEO } from '../constants/seo';
 
 
@@ -129,6 +130,11 @@ export default function Contact() {
                 WhatsApp: +{COMPANY_INFO.whatsapp}
               </a>
             </Card>
+          </div>
+
+          <div className="mb-16">
+            <h2 className="text-3xl font-bold text-neutral-900 mb-6 text-center">Visit Our Office</h2>
+            <LocationMap />
           </div>
 
           <div className="grid grid-cols-1 lg:grid-cols-2 gap-12" >

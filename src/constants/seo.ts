@@ -31,6 +31,11 @@ export const PAGE_SEO = {
     description:
       'Custom sheet and reel cutting, just-in-time delivery and super stockist supply of paper and board from Surat to businesses across India.',
   },
+  surat: {
+    title: 'Paper & Board Supplier in Surat | Bright Paper, Udhna',
+    description:
+      'Paper supplier in Surat since 2007: FBB, SBS, duplex board, kraft paper, art paper and kappa board from ready stock in Udhna-Pandesara, cut to your size.',
+  },
   contact: {
     title: 'Contact Bright Paper | Paper Supplier in Udhna, Surat',
     description:
@@ -70,6 +75,7 @@ export function allRouteSeo(): { path: string; title: string; description: strin
     { path: '/gallery', ...PAGE_SEO.gallery },
     { path: '/services', ...PAGE_SEO.services },
     { path: '/contact', ...PAGE_SEO.contact },
+    { path: '/paper-supplier-surat', ...PAGE_SEO.surat },
     ...Object.entries(PRODUCT_SEO).map(([slug, p]) => ({
       path: `/products/${slug}`,
       ...productSeo(p.name, p.description),
