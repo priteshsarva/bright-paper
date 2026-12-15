@@ -37,7 +37,7 @@ export const COMPANY_INFO = {
     // youtube: 'https://www.youtube.com/yourprofile',
   },
   address: {
-    street: 'Plot No. 128/129, 2nd Floor, Laxminarayan Industrial Estate, BRC Compound, Opp. Daksheshwar Mahadev Temple, Udhana-Pandesara',
+    street: 'Plot No. E-128/129, 2nd Floor, Laxminarayan Industrial Estate, BRC Compound, Opp Daksheshwar Mahadev Temple, Udhana-Pandesara Road',
     city: 'Surat',
     state: 'Gujarat',
     country: 'India',
@@ -72,7 +72,7 @@ export const OWNER_INFO = {
     // youtube: 'https://www.youtube.com/yourprofile',
   },
   address: {
-    street: 'Plot No. 128/129, 2nd Floor, Laxminarayan Industrial Estate, BRC Compound, Opp. Daksheshwar Mahadev Temple, Udhana-Pandesara',
+    street: 'Plot No. E-128/129, 2nd Floor, Laxminarayan Industrial Estate, BRC Compound, Opp Daksheshwar Mahadev Temple, Udhana-Pandesara Road',
     city: 'Surat',
     state: 'Gujarat',
     country: 'India',

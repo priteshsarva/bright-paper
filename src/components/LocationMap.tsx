@@ -5,7 +5,7 @@ const { address } = COMPANY_INFO;
 
 // Business name plus address, so Google Maps pins the Bright Paper listing
 // rather than a bare street address. The embed URL needs no API key.
-const MAP_QUERY = `${COMPANY_INFO.name}, Laxminarayan Industrial Estate, Udhana-Pandesara, ${address.city}, ${address.state} ${address.pincode}`;
+const MAP_QUERY = `${COMPANY_INFO.name}, Laxminarayan Industrial Estate, Udhana-Pandesara Road,${address.city}, ${address.state} ${address.pincode}`;
 const EMBED_URL = `https://maps.google.com/maps?q=${encodeURIComponent(MAP_QUERY)}&z=16&output=embed`;
 
 interface LocationMapProps {
